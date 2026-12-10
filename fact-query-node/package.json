@@ -47,7 +47,7 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "miniflare": "^4.20260730.0",
+    "miniflare": "^5.0.0",
     "typescript": "^7.0.0"
   },
   "engines": {
